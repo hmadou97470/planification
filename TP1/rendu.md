@@ -8,7 +8,7 @@ Votre pari avant de commencer : la mise en service du 01/03/2027 vous semble-t-e
 
 ### Objectif
 
-TODO(TP1.1-a) — le livrable, et sa date de mise en service.
+Thomas veut une application de commande pour l'entreprise GrandArome au 01/03/2027
 
 ### Inclus (repris du cas, déjà rempli)
 
@@ -21,31 +21,31 @@ TODO(TP1.1-a) — le livrable, et sa date de mise en service.
 
 ### Hors périmètre (3 au moins)
 
-TODO(TP1.1-b)
+- pas d'application mobile à installer (un site web utilisable sur téléphone suffit), 
+- pas de programme de fidélité, 
+- pas de vente aux particuliers, 
+- pas de suivi du livreur en temps réel. 
 
 
 ## TP1.2 Le triangle
 
-Contrainte fixée par Thomas : TODO(TP1.2-a) — périmètre, délai ou coût, et pourquoi.
+Périmètre : Livraison d'une application de commande déployer sur serveur, avant le 01/03/2027, le budget est voté 
+non modifiable. 
 
-Arbitrage proposé si la date ne tient pas : TODO(TP1.2-b) — sur quelle autre contrainte, et comment.
 
 ## TP1.3 Livrable, activité ou jalon
 
-*Exemple résolu (site de mangues de la démonstration) : « Spécifications validées » est un jalon.*
-
-| element | type |
-|---|---|
-| Maquettes des écrans de commande | TODO(TP1.3-a) |
-| Interviewer trois cafés clients | TODO(TP1.3-a) |
-| Choix du prestataire de paiement validé par Nadège | TODO(TP1.3-a) |
-| Guide d'utilisation pour les cafés | TODO(TP1.3-a) |
-| Former l'équipe de Karim | TODO(TP1.3-a) |
-| Recette signée par Odile | TODO(TP1.3-a) |
-| Application installée sur le serveur de production | TODO(TP1.3-a) |
-| Rédiger les textes des écrans | TODO(TP1.3-a) |
+1. Choix du prestataire de paiement validé par Nadège
+2. Rédiger les textes des écrans
+3. Maquettes des écrans de commande
+4. Recette signée par Odile
+5. Application installée sur le serveur de production
+6. Guide d'utilisation pour les cafés
+7. Former l'équipe de Karim
+8. Interviewer trois cafés clients
 
 
 ## Bonus
-
-TODO(TP1.B1)
+1. Un développeur est absent deux semaines.
+2. La recette trouve plus d'anomalies que prévu.
+3. Le transporteur signe son contrat trois semaines plus tard que prévu.
