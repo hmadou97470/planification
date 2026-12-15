@@ -4,7 +4,7 @@ Remplacez chaque TODO par votre réponse. Gardez les titres et les en-têtes de 
 
 ## TP2.1 La WBS
 
-Rien à écrire ici : tout se fait dans planning.gan. Construisez un arbre sur 3 niveaux : le projet, 4 à 7 lots, puis les livrables. Chaque tâche du dernier niveau porte un nom de livrable ; les jalons sont placés dans leur lot. Mettez tout le périmètre de la fiche projet, et rien d'autre.
+Rien à écrire ici : tout se fait dans planning.1gan. Construisez un arbre sur 3 niveaux : le projet, 4 à 7 lots, puis les livrables. Chaque tâche du dernier niveau porte un nom de livrable ; les jalons sont placés dans leur lot. Mettez tout le périmètre de la fiche projet, et rien d'autre.
 
 
 ## TP2.2 Les jalons
