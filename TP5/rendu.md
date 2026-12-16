@@ -10,35 +10,29 @@ Rien à écrire ici : tout se fait dans planning.gan. Créez les liens décrits 
 
 
 ## TP5.2 Le calcul à la main
-
-Le jour 0 est le début du lundi 07/12/2026. fin = début + durée, en jours ouvrés. marge = debut_tard − debut_tot.
-
-*Exemple résolu (site de mangues de la démonstration) : avec le jour 0 au lundi 19/04/2027, « Spécifications fonctionnelles » commence au plus tôt au jour 5 et finit au plus tôt au jour 11. Au plus tard, mêmes valeurs, donc sa marge est 0.*
-
-| id | debut_tot | fin_tot | debut_tard | fin_tard | marge |
-|---|---|---|---|---|---|
-| T1 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| J1 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| T2 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| T3 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| J2 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| T4 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| T5 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| T6 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| T7 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| T8 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| J3 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| T9 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| T10 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| PROV | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
-| J4 | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-a) | TODO(TP5.2-b) |
+id	debut_tot	fin_tot	debut_tard	fin_tard	marge
+T1	0	5	0	5	0
+J1	5	5	5	5	0
+T2	5	13	5	13	0
+T3	5	11	7	13	2
+J2	11	11	25	25	14
+T4	13	23	13	23	0
+T5	25	31	25	31	0
+T6	5	9	27	31	22
+T7	23	28	26	31	3
+T8	31	39	31	39	0
+J3	39	39	39	39	0
+T9	39	41	39	41	0
+T10	41	45	41	45	0
+PROV	45	54	45	54	0
+J4	54	54	54	54	0
 
 
 ## TP5.3 Le chemin critique
 
-Tâches à marge nulle, dans l'ordre : TODO(TP5.3-a)
+Tâches à marge nulle, dans l'ordre : T1, J1, T2, T4, T5, T8, J3, T9, T10, PROV, J4
 
-Durée du projet : TODO(TP5.3-a)
+Durée du projet : 54 jours ouvrés (du 07/12/2026 au 26/02/2027 inclus ; mise en service J4 le lundi 01/03/2027)
 
 
 ## Partie 2 — Surcharge et baseline
