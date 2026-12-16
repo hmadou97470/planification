@@ -10,26 +10,26 @@ E = (O + 4M + P) ÷ 6, en jours-personne. Quand P dépasse le double de O, écri
 
 | id | tache | O | M | P | E | hypothese |
 |---|---|---|---|---|---|---|
-| T1 | Cahier des charges | TODO(TP3.1-a) | TODO(TP3.1-a) | TODO(TP3.1-a) | TODO(TP3.1-b) | TODO(TP3.1-c) |
-| T2 | Maquettes des écrans | TODO(TP3.1-a) | TODO(TP3.1-a) | TODO(TP3.1-a) | TODO(TP3.1-b) | TODO(TP3.1-c) |
-| T3 | Modèle des données | TODO(TP3.1-a) | TODO(TP3.1-a) | TODO(TP3.1-a) | TODO(TP3.1-b) | TODO(TP3.1-c) |
-| T4 | Écran de commande | TODO(TP3.1-a) | TODO(TP3.1-a) | TODO(TP3.1-a) | TODO(TP3.1-b) | TODO(TP3.1-c) |
-| T5 | Intégration du paiement | TODO(TP3.1-a) | TODO(TP3.1-a) | TODO(TP3.1-a) | TODO(TP3.1-b) | TODO(TP3.1-c) |
-| T6 | Envoi des commandes à l'entrepôt | TODO(TP3.1-a) | TODO(TP3.1-a) | TODO(TP3.1-a) | TODO(TP3.1-b) | TODO(TP3.1-c) |
-| T7 | Mails de confirmation et historique | TODO(TP3.1-a) | TODO(TP3.1-a) | TODO(TP3.1-a) | TODO(TP3.1-b) | TODO(TP3.1-c) |
-| T8 | Recette | TODO(TP3.1-a) | TODO(TP3.1-a) | TODO(TP3.1-a) | TODO(TP3.1-b) | TODO(TP3.1-c) |
-| T9 | Installation en production | TODO(TP3.1-a) | TODO(TP3.1-a) | TODO(TP3.1-a) | TODO(TP3.1-b) | TODO(TP3.1-c) |
-| T10 | Formation de l'équipe de l'entrepôt | TODO(TP3.1-a) | TODO(TP3.1-a) | TODO(TP3.1-a) | TODO(TP3.1-b) | TODO(TP3.1-c) |
-| PROV | provision |  |  |  | TODO(TP3.2-c) |  |
+| T1 | Cahier des charges | 4 | 5 | 6 | 5,0 | — |
+| T2 | Maquettes des écrans | 3 | 4 | 5 | 4,0 | — |
+| T3 | Modèle des données | 2 | 3 | 4 | 3,0 | — |
+| T4 | Écran de commande | 6 | 8 | 10 | 8,0 | — |
+| T5 | Intégration du paiement | 3 | 5 | 13 | 6,0 | La documentation technique du prestataire de paiement n'a pas encore été reçue. |
+| T6 | Envoi des commandes à l'entrepôt | 3 | 4 | 5 | 4,0 | — |
+| T7 | Mails de confirmation et historique | 2 | 3 | 10 | 4,0 | Le format des mails de confirmation n'a pas encore été validé par Thomas. |
+| T8 | Recette | 4 | 5 | 12 | 5,8 | Le nombre d'anomalies qui seront découvertes lors de la recette est inconnu. |
+| T9 | Installation en production | 1 | 2 | 3 | 2,0 | — |
+| T10 | Formation de l'équipe de l'entrepôt | 1 | 2 | 3 | 2,0 | — |
+| PROV | provision |  |  |  | 9 |  |
 
 
 ## TP3.2 Risques et provision
 
 | id | risque | probabilite | impact | criticite | parade | responsable |
 |---|---|---|---|---|---|---|
-| R1 | TODO(TP3.2-a) |  |  | TODO(TP3.2-b) |  |  |
-| R2 | TODO(TP3.2-a) |  |  | TODO(TP3.2-b) |  |  |
-| R3 | TODO(TP3.2-a) |  |  | TODO(TP3.2-b) |  |  |
+| R1 | Retard ou manque de précision de la documentation du prestataire de paiement (T5) | 3 | 3 | 9 | Relancer le prestataire et valider le choix dès L2 avec la documentation technique | Thomas |
+| R2 | Découverte d'un nombre élevé d'anomalies bloquantes lors de la recette (T8) | 2 | 3 | 6 | Réaliser des tests intermédiaires avant la recette et conserver une provision visible | Odile Grain |
+| R3 | Validation tardive du format des mails de confirmation par le client (T7) | 2 | 2 | 4 | Faire valider les gabarits de mails dès la phase de conception | Thomas |
 
 La provision est la ligne PROV du tableau « Estimation » : un tiers de la somme des P − E, arrondi au jour. On ne gonfle aucune tâche.
 
@@ -43,6 +43,6 @@ Dans planning.gan, donnez à chaque tâche une personne du cas et sa part du tem
 
 ## Bonus
 
-TODO(TP3.B1)
+Si une personne passe de 100 % à 50 % sur une tâche à charge égale, la durée double (car durée = charge ÷ affectation).
 
-TP3.B2 (planning.gan) : TODO(TP3.B2)
+TP3.B2 (planning.gan) : Tâche « PROV Provision » ajoutée dans le lot L5 Mise en service avec une durée de 9 jours ouvrés, sans gonfler les estimations des tâches T1 à T10.

@@ -1,10 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?><project name="Application de commande GrandArome" company="" webLink="http://" view-date="2027-03-01" view-index="0" version="3.4.3403" locale="fr_FR">
-    <description/>
-    <view zooming-state="default:0" id="gantt-chart">
-        <field id="tpd3" name="Nom" width="345" order="0"/>
-        <field id="tpd4" name="Date de début" width="10" order="1"/>
-        <field id="tpd5" name="Date de fin" width="74" order="2"/>
-        <field id="tpd15" name="Notes" width="20" order="3"/>
+<?xml version="1.0" encoding="UTF-8"?><project name="Application de commande GrandArome" company="GrandArome" webLink="" view-date="2026-12-07" view-index="1" version="3.4.3404" locale="fr_FR">
+    <description><![CDATA[Planning TP3/TP4 — Application de commande GrandArome]]></description>
+    <view zooming-state="default:5" id="gantt-chart">
+        <field id="tpd3" name="Nom" width="173" order="0"/>
+        <field id="tpd4" name="Date de début" width="65" order="1"/>
+        <field id="tpd5" name="Date de fin" width="65" order="2"/>
+        <field id="tpd6" name="Durée" width="43" order="3"/>
         <option id="filter.completedTasks" value="false"/>
         <option id="filter.dueTodayTasks" value="false"/>
         <option id="filter.overdueTasks" value="false"/>
@@ -18,8 +18,8 @@
         </filters>
     </view>
     <view id="resource-table">
-        <field id="0" name="Nom" width="692" order="0"/>
-        <field id="1" name="Rôle par défaut" width="260" order="1"/>
+        <field id="0" name="Nom" width="207" order="0"/>
+        <field id="1" name="Rôle par défaut" width="85" order="1"/>
     </view>
     <!-- -->
     <calendars>
@@ -31,6 +31,12 @@
             <overriden-day-types/>
             <days/>
         </day-types>
+        <date year="2026" month="12" date="25" type="HOLIDAY"><![CDATA[Noël]]></date>
+        <date year="2026" month="12" date="28" type="HOLIDAY"><![CDATA[Fermeture GrandArome]]></date>
+        <date year="2026" month="12" date="29" type="HOLIDAY"><![CDATA[Fermeture GrandArome]]></date>
+        <date year="2026" month="12" date="30" type="HOLIDAY"><![CDATA[Fermeture GrandArome]]></date>
+        <date year="2026" month="12" date="31" type="HOLIDAY"><![CDATA[Fermeture GrandArome]]></date>
+        <date year="2027" month="1" date="1" type="HOLIDAY"><![CDATA[Jour de l'an / Fermeture GrandArome]]></date>
     </calendars>
     <tasks empty-milestones="true">
         <taskproperties>
@@ -45,36 +51,89 @@
             <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
             <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
         </taskproperties>
-        <task id="0" uid="8a0731d2714b4e8fa6de25c1b16febd0" name="Application de commande GrandArome" meeting="false" start="2026-12-15" duration="55" complete="0" expand="true">
-            <task id="1" uid="b6077f773f4f4debb7401638567cb3c4" name="Cadrage et conception" meeting="false" start="2026-12-15" duration="3" complete="0" expand="false">
-                <task id="2" uid="6a52581e2bb24422b2e11ab2bbbaf9d5" name="Spécifications fonctionnelles" meeting="false" start="2026-12-16" duration="1" complete="0" expand="true"/>
-                <task id="3" uid="07aaafc9431b4609b70f88e04632ea0c" name="Maquettes des écrans de commande" meeting="false" start="2026-12-17" duration="1" complete="0" expand="true"/>
-                <task id="7" uid="51ce2e7b74964ed88e5801737243e450" name="Textes des écrans et guide d'utilisation" meeting="false" start="2026-12-15" duration="1" complete="0" expand="true"/>
-                <task id="4" uid="8032cd41abe64fccbc5e76268c220cc3" name="Cadrage et maquettes validés" meeting="true" start="2026-12-18" duration="0" complete="0" expand="true"/>
+        <task id="0" uid="724432eab9ba4b0b8ae9f76919ae501b" name="Application de commande GrandArome" meeting="false" start="2026-12-07" duration="49" complete="0" expand="true">
+            <task id="1" uid="636b6a86994b4c1399c1bcadc695fa4e" name="Cadrage" meeting="false" start="2026-12-07" duration="5" complete="0" expand="true">
+                <task id="2" uid="757317969cf1470a9fc5bc760c5cf4d3" name="Cahier des charges" color="#8cb6ce" meeting="false" start="2026-12-07" duration="5" complete="0" expand="true">
+                    <depend id="3" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="3" uid="c3f125db90f445d48b8c5a9be1492a22" name="Besoins validés" meeting="true" start="2026-12-14" duration="0" complete="0" expand="true">
+                    <depend id="5" type="2" difference="0" hardness="Strong"/>
+                    <depend id="6" type="2" difference="0" hardness="Strong"/>
+                </task>
             </task>
-            <task id="5" uid="e01ad895c30548dc88568d445d3341f4" name="Réalisation" meeting="false" start="2026-12-15" duration="6" complete="0" expand="false">
-                <task id="6" uid="4a3f7ea065784653b346e72f43dda9e2" name="Module de commande et historique client" meeting="false" start="2026-12-22" duration="1" complete="0" expand="true"/>
-                <task id="8" uid="35501a25f72647198df9e3f907f9c8c7" name="Système de mails de confirmation" meeting="false" start="2026-12-15" duration="1" complete="0" expand="true"/>
-                <task id="9" uid="d87e1d88a33049349f04f3e352fb8a93" name="Interface de transmission vers l'entrepôt" meeting="false" start="2026-12-15" duration="1" complete="0" expand="true"/>
-                <task id="10" uid="85a1e4e281af430c94dd51b6c4903ccc" name="Intégration du module de paiement" meeting="false" start="2026-12-15" duration="1" complete="0" expand="true"/>
-                <task id="11" uid="04eb4639408945aa8e3c74dd87fe63ba" name="Prestataire de paiement validé" meeting="true" start="2026-12-15" duration="0" complete="0" expand="true"/>
+            <task id="4" uid="5990250c724e4c8e91bdda191658eb5f" name="Conception" meeting="false" start="2026-12-14" duration="8" complete="0" expand="true">
+                <task id="5" uid="140acd32f88f42e5941fb574e66d49dd" name="Maquettes des écrans" color="#8cb6ce" meeting="false" start="2026-12-14" duration="8" complete="0" expand="true">
+                    <depend id="7" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="6" uid="c6f4f065d6f446aabff9cdbc7734cd40" name="Modèle des données" color="#8cb6ce" meeting="false" start="2026-12-14" duration="6" complete="0" expand="true">
+                    <depend id="7" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="7" uid="fc7135f8a55a497fb7c2df85e7bd7b3b" name="Choix du prestataire de paiement validé" meeting="true" start="2026-12-24" duration="0" complete="0" expand="true">
+                    <depend id="9" type="2" difference="0" hardness="Strong"/>
+                    <depend id="10" type="2" difference="0" hardness="Strong"/>
+                </task>
             </task>
-            <task id="12" uid="c9ebeb1238b04cf9966b174319be46df" name="Recette et Conformité" meeting="false" start="2026-12-15" duration="1" complete="0" expand="false">
-                <task id="13" uid="ba0f3004e3bb4f0cabf1a89c47f8640c" name="Environnement et cahier de recette" meeting="false" start="2026-12-15" duration="1" complete="0" expand="true"/>
-                <task id="14" uid="d2486c74cd234573b5c99eb633fe382a" name="Procès-verbal de recette" meeting="false" start="2026-12-15" duration="1" complete="0" expand="true"/>
-                <task id="15" uid="ebdab8a8a92b4ad5ab27c7c9743ea276" name="Recette prononcée" meeting="true" start="2026-12-15" duration="0" complete="0" expand="true"/>
+            <task id="8" uid="cf30a2ceba88402ca57700293651d01d" name="Réalisation" meeting="false" start="2026-12-24" duration="15" complete="0" expand="true">
+                <task id="9" uid="68a1a49d8cc54be9b3d0304bfe6a3027" name="Écran de commande" color="#8cb6ce" meeting="false" start="2026-12-24" duration="10" complete="0" expand="true">
+                    <depend id="12" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="10" uid="7cedc9e0ae674972ae6d50fbc4e2a9ef" name="Intégration du paiement" color="#8cb6ce" meeting="false" start="2026-12-24" duration="6" complete="0" expand="true">
+                    <depend id="11" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="11" uid="337afca2b0534f33a7b82dd20c8c1a0d" name="Envoi des commandes à l'entrepôt" color="#8cb6ce" meeting="false" start="2027-01-11" duration="4" complete="0" expand="true">
+                    <depend id="14" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="12" uid="a796b6f5517a463fbac73b9b6f34740b" name="Mails de confirmation et historique" color="#8cb6ce" meeting="false" start="2027-01-15" duration="5" complete="0" expand="true">
+                    <depend id="14" type="2" difference="0" hardness="Strong"/>
+                </task>
             </task>
-            <task id="16" uid="d1b32991ee2b4dd2ae2d4b3bcdbc263f" name="Déploiement et formation" meeting="false" start="2026-12-15" duration="55" complete="0" expand="true">
-                <task id="17" uid="a92dfe8e33ae4ad78767a5f2bb381877" name="Application installée sur le serveur de production" meeting="false" start="2026-12-15" duration="1" complete="0" expand="true"/>
-                <task id="18" uid="01153fcecb164c5a8ec85eaa378ac09a" name="Support de formation entrepôt" meeting="false" start="2026-12-15" duration="1" complete="0" expand="true"/>
-                <task id="19" uid="03cbf38e64594572ae8bf7cb6184915c" name="Équipe de l'entrepôt formée" meeting="false" start="2026-12-15" duration="1" complete="0" expand="true"/>
-                <task id="20" uid="65111e8c2de04822b24ce946a8f295c5" name="Mise en service" meeting="false" start="2027-03-01" duration="1" complete="0" expand="true"/>
+            <task id="13" uid="f2ce75de05c945cb8ba6678640980d60" name="Recette et Conformité" meeting="false" start="2027-01-22" duration="8" complete="0" expand="true">
+                <task id="14" uid="dc630442ceb6464cac3c0d83c106c631" name="Recette" color="#8cb6ce" meeting="false" start="2027-01-22" duration="8" complete="0" expand="true">
+                    <depend id="15" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="15" uid="dc57e60b33144859b8cf7a8d0d45d49c" name="Recette signée" meeting="true" start="2027-02-03" duration="0" complete="0" expand="true">
+                    <depend id="17" type="2" difference="0" hardness="Strong"/>
+                    <depend id="18" type="2" difference="0" hardness="Strong"/>
+                </task>
+            </task>
+            <task id="16" uid="3bcdeb7484b54959b34a34706477d7ce" name="Mise en service" meeting="false" start="2027-02-03" duration="13" complete="0" expand="true">
+                <task id="17" uid="3701f845e34b4d4eb0e4c30c7b8bc538" name="Installation en production" color="#8cb6ce" meeting="false" start="2027-02-03" duration="2" complete="0" expand="true">
+                    <depend id="19" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="18" uid="403c9ca59dbf4990878248575325c5cf" name="Formation de l'équipe de l'entrepôt" color="#8cb6ce" meeting="false" start="2027-02-03" duration="4" complete="0" expand="true">
+                    <depend id="19" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="19" uid="35fc7681e7f74147859b4e4b19873828" name="PROV Provision" color="#ffcc66" meeting="false" start="2027-02-09" duration="9" complete="0" expand="true">
+                    <depend id="20" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="20" uid="b7c358da875f4ead899a1d431a3d68ef" name="Mise en service" meeting="true" start="2027-02-22" duration="0" complete="0" expand="true"/>
             </task>
         </task>
     </tasks>
-    <resources/>
-    <allocations/>
-    <vacations/>
+    <resources>
+        <resource id="0" name="Analyste" function="Default:0" contacts="" phone=""/>
+        <resource id="1" name="Développeur 1" function="Default:0" contacts="" phone=""/>
+        <resource id="2" name="Développeuse 2" function="Default:0" contacts="" phone=""/>
+        <resource id="3" name="Testeuse" function="Default:0" contacts="" phone=""/>
+        <resource id="4" name="Karim Caisse" function="Default:0" contacts="" phone=""/>
+    </resources>
+    <allocations>
+        <allocation task-id="2" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="5" resource-id="0" function="Default:0" responsible="true" load="50.0"/>
+        <allocation task-id="6" resource-id="1" function="Default:0" responsible="true" load="50.0"/>
+        <allocation task-id="10" resource-id="1" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="11" resource-id="1" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="17" resource-id="1" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="9" resource-id="2" function="Default:0" responsible="true" load="80.0"/>
+        <allocation task-id="12" resource-id="2" function="Default:0" responsible="true" load="80.0"/>
+        <allocation task-id="14" resource-id="3" function="Default:0" responsible="true" load="75.0"/>
+        <allocation task-id="18" resource-id="4" function="Default:0" responsible="true" load="50.0"/>
+    </allocations>
+    <vacations>
+        <vacation start="2027-02-22" end="2027-02-25" resourceid="1"/>
+        <vacation start="2027-02-15" end="2027-02-20" resourceid="2"/>
+        <vacation start="2027-02-08" end="2027-02-10" resourceid="3"/>
+    </vacations>
     <previous/>
     <roles roleset-name="Default"/>
 </project>
