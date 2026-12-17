@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="Application de commande GrandArome" company="GrandArome" webLink="" view-date="2026-12-07" view-index="0" gantt-divider-location="420" resource-divider-location="300" version="3.2.3247" locale="fr_FR">
+    <description><![CDATA[Planning TP7 — Suivi au 15/01/2027 (baseline après comité enregistrée + avancements saisis)]]></description>
+    <view zooming-state="default:2" id="gantt-chart">
+        <field id="tpd3" name="Nom" width="210" order="0"/>
+        <field id="tpd4" name="Date de début" width="70" order="1"/>
+        <field id="tpd5" name="Date de fin" width="70" order="2"/>
+        <field id="tpd6" name="Durée" width="45" order="3"/>
+        <field id="tpd7" name="Avancement" width="55" order="4"/>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Nom" width="210" order="0"/>
+        <field id="1" name="Rôle par défaut" width="86" order="1"/>
+    </view>
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+        <date year="2026" month="12" date="25" type="HOLIDAY"><![CDATA[Noël]]></date>
+        <date year="2026" month="12" date="28" type="HOLIDAY"><![CDATA[Fermeture GrandArome]]></date>
+        <date year="2026" month="12" date="29" type="HOLIDAY"><![CDATA[Fermeture GrandArome]]></date>
+        <date year="2026" month="12" date="30" type="HOLIDAY"><![CDATA[Fermeture GrandArome]]></date>
+        <date year="2026" month="12" date="31" type="HOLIDAY"><![CDATA[Fermeture GrandArome]]></date>
+        <date year="2027" month="1" date="1" type="HOLIDAY"><![CDATA[Jour de l'an / Fermeture GrandArome]]></date>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="0" name="Application de commande GrandArome" meeting="false" start="2026-12-07" duration="54" complete="0" expand="true">
+            <task id="1" name="Cadrage" meeting="false" start="2026-12-07" duration="5" complete="100" expand="true">
+                <task id="2" name="T1 Cahier des charges" color="#8cb6ce" meeting="false" start="2026-12-07" duration="5" complete="100" expand="true">
+                    <depend id="3" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="3" name="J1 Besoins validés" meeting="true" start="2026-12-14" duration="0" complete="100" expand="true">
+                    <depend id="5" type="2" difference="0" hardness="Strong"/>
+                    <depend id="6" type="2" difference="0" hardness="Strong"/>
+                </task>
+            </task>
+            <task id="4" name="Conception" meeting="false" start="2026-12-14" duration="8" complete="100" expand="true">
+                <task id="5" name="T2 Maquettes des écrans" color="#8cb6ce" meeting="false" start="2026-12-14" duration="8" complete="100" expand="true">
+                    <depend id="9" type="2" difference="0" hardness="Strong"/>
+                    <depend id="21" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="6" name="T3 Modèle des données" color="#8cb6ce" meeting="false" start="2026-12-14" duration="6" complete="100" expand="true">
+                    <depend id="7" type="2" difference="0" hardness="Strong"/>
+                    <depend id="9" type="2" difference="0" hardness="Strong"/>
+                    <depend id="11" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="7" name="J2 Choix du prestataire de paiement validé" meeting="true" start="2026-12-22" duration="0" complete="100" expand="true">
+                    <depend id="10" type="2" difference="0" hardness="Strong"/>
+                    <depend id="24" type="2" difference="0" hardness="Strong"/>
+                </task>
+            </task>
+            <task id="8" name="Réalisation" meeting="false" start="2026-12-22" duration="20" complete="0" expand="true">
+                <task id="9" name="T4 Écran de commande" color="#8cb6ce" meeting="false" start="2026-12-24" duration="10" complete="79" expand="true">
+                    <depend id="10" type="2" difference="2" hardness="Strong"/>
+                    <depend id="12" type="2" difference="0" hardness="Strong"/>
+                    <depend id="23" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="10" name="T5 Intégration du paiement" color="#8cb6ce" meeting="false" start="2027-01-19" duration="6" complete="0" expand="true">
+                    <depend id="14" type="2" difference="0" hardness="Strong"/>
+                    <depend id="22" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="11" name="T6 Envoi des commandes à l'entrepôt" color="#8cb6ce" meeting="false" start="2026-12-22" duration="4" complete="100" expand="true">
+                    <depend id="14" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="12" name="T7 Mails de confirmation et historique" color="#8cb6ce" meeting="false" start="2027-01-15" duration="5" complete="0" expand="true">
+                    <depend id="14" type="2" difference="0" hardness="Strong"/>
+                </task>
+            </task>
+            <task id="13" name="Recette et Conformité" meeting="false" start="2026-12-22" duration="32" complete="0" expand="true">
+                <task id="14" name="T8 Recette" color="#8cb6ce" meeting="false" start="2027-01-27" duration="8" complete="0" expand="true">
+                    <depend id="15" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="15" name="J3 Recette signée" meeting="true" start="2027-02-08" duration="0" complete="0" expand="true">
+                    <depend id="17" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="21" name="C1 Information des clients sur leurs données" color="#99cc99" meeting="false" start="2026-12-24" duration="4" complete="100" expand="true">
+                    <depend id="25" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="23" name="C3 Vérification de l'accessibilité" color="#99cc99" meeting="false" start="2027-01-15" duration="2" complete="0" expand="true">
+                    <depend id="25" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="22" name="C2 Revue de sécurité" color="#99cc99" meeting="false" start="2027-01-27" duration="2" complete="0" expand="true">
+                    <depend id="25" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="24" name="J5 Attestation du prestataire de paiement reçue" meeting="true" start="2026-12-22" duration="0" complete="100" expand="true">
+                    <depend id="17" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="25" name="C4 Validation de conformité par Odile" color="#ff9999" meeting="false" start="2027-01-29" duration="10" complete="0" expand="true">
+                    <depend id="26" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="26" name="J6 Conformité validée" meeting="true" start="2027-02-12" duration="0" complete="0" expand="true">
+                    <depend id="17" type="2" difference="0" hardness="Strong"/>
+                </task>
+            </task>
+            <task id="16" name="Mise en service" meeting="false" start="2027-02-12" duration="11" complete="0" expand="true">
+                <task id="17" name="T9 Installation en production" color="#8cb6ce" meeting="false" start="2027-02-12" duration="2" complete="0" expand="true">
+                    <depend id="18" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="18" name="T10 Formation de l'équipe de l'entrepôt" color="#8cb6ce" meeting="false" start="2027-02-16" duration="4" complete="0" expand="true">
+                    <depend id="19" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="19" name="PROV Provision" color="#ffcc66" meeting="false" start="2027-02-22" duration="5" complete="0" expand="true">
+                    <depend id="20" type="2" difference="0" hardness="Strong"/>
+                </task>
+                <task id="20" name="J4 Mise en service" meeting="true" start="2027-03-01" duration="0" complete="0" expand="true"/>
+            </task>
+        </task>
+    </tasks>
+    <resources>
+        <resource id="0" name="Analyste" function="Default:0" contacts="" phone=""/>
+        <resource id="1" name="Développeur 1" function="Default:0" contacts="" phone=""/>
+        <resource id="2" name="Développeuse 2" function="Default:0" contacts="" phone=""/>
+        <resource id="3" name="Testeuse" function="Default:0" contacts="" phone=""/>
+        <resource id="4" name="Karim Caisse" function="Default:0" contacts="" phone=""/>
+    </resources>
+    <allocations>
+        <allocation task-id="2" resource-id="0" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="5" resource-id="0" function="Default:0" responsible="true" load="50.0"/>
+        <allocation task-id="6" resource-id="1" function="Default:0" responsible="true" load="50.0"/>
+        <allocation task-id="9" resource-id="2" function="Default:0" responsible="true" load="80.0"/>
+        <allocation task-id="10" resource-id="1" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="11" resource-id="1" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="12" resource-id="2" function="Default:0" responsible="true" load="80.0"/>
+        <allocation task-id="14" resource-id="3" function="Default:0" responsible="true" load="75.0"/>
+        <allocation task-id="17" resource-id="1" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="18" resource-id="4" function="Default:0" responsible="true" load="50.0"/>
+        <allocation task-id="21" resource-id="0" function="Default:0" responsible="true" load="50.0"/>
+        <allocation task-id="22" resource-id="1" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="23" resource-id="3" function="Default:0" responsible="true" load="75.0"/>
+    </allocations>
+    <vacations>
+        <vacation start="2027-02-22" end="2027-02-25" resourceid="1"/>
+        <vacation start="2027-02-15" end="2027-02-20" resourceid="2"/>
+        <vacation start="2027-02-08" end="2027-02-10" resourceid="3"/>
+    </vacations>
+    <previous>
+        <previous-tasks name="Baseline TP5">
+            <previous-task id="2" start="2026-12-07" duration="5" meeting="false" super="false"/>
+            <previous-task id="3" start="2026-12-14" duration="0" meeting="true" super="false"/>
+            <previous-task id="5" start="2026-12-14" duration="8" meeting="false" super="false"/>
+            <previous-task id="6" start="2026-12-14" duration="6" meeting="false" super="false"/>
+            <previous-task id="7" start="2026-12-22" duration="0" meeting="true" super="false"/>
+            <previous-task id="9" start="2026-12-24" duration="10" meeting="false" super="false"/>
+            <previous-task id="10" start="2027-01-19" duration="6" meeting="false" super="false"/>
+            <previous-task id="11" start="2026-12-22" duration="4" meeting="false" super="false"/>
+            <previous-task id="12" start="2027-01-15" duration="5" meeting="false" super="false"/>
+            <previous-task id="14" start="2027-01-27" duration="8" meeting="false" super="false"/>
+            <previous-task id="15" start="2027-02-08" duration="0" meeting="true" super="false"/>
+            <previous-task id="17" start="2027-02-08" duration="2" meeting="false" super="false"/>
+            <previous-task id="18" start="2027-02-10" duration="4" meeting="false" super="false"/>
+            <previous-task id="19" start="2027-02-16" duration="9" meeting="false" super="false"/>
+            <previous-task id="20" start="2027-03-01" duration="0" meeting="true" super="false"/>
+        </previous-tasks>
+        <previous-tasks name="Baseline TP6 après comité">
+            <previous-task id="2" start="2026-12-07" duration="5" meeting="false" super="false"/>
+            <previous-task id="3" start="2026-12-14" duration="0" meeting="true" super="false"/>
+            <previous-task id="5" start="2026-12-14" duration="8" meeting="false" super="false"/>
+            <previous-task id="6" start="2026-12-14" duration="6" meeting="false" super="false"/>
+            <previous-task id="7" start="2026-12-22" duration="0" meeting="true" super="false"/>
+            <previous-task id="9" start="2026-12-24" duration="10" meeting="false" super="false"/>
+            <previous-task id="10" start="2027-01-19" duration="6" meeting="false" super="false"/>
+            <previous-task id="11" start="2026-12-22" duration="4" meeting="false" super="false"/>
+            <previous-task id="12" start="2027-01-15" duration="5" meeting="false" super="false"/>
+            <previous-task id="14" start="2027-01-27" duration="8" meeting="false" super="false"/>
+            <previous-task id="15" start="2027-02-08" duration="0" meeting="true" super="false"/>
+            <previous-task id="21" start="2026-12-24" duration="4" meeting="false" super="false"/>
+            <previous-task id="22" start="2027-01-27" duration="2" meeting="false" super="false"/>
+            <previous-task id="23" start="2027-01-15" duration="2" meeting="false" super="false"/>
+            <previous-task id="24" start="2026-12-22" duration="0" meeting="true" super="false"/>
+            <previous-task id="25" start="2027-01-29" duration="10" meeting="false" super="false"/>
+            <previous-task id="26" start="2027-02-12" duration="0" meeting="true" super="false"/>
+            <previous-task id="17" start="2027-02-12" duration="2" meeting="false" super="false"/>
+            <previous-task id="18" start="2027-02-16" duration="4" meeting="false" super="false"/>
+            <previous-task id="19" start="2027-02-22" duration="5" meeting="false" super="false"/>
+            <previous-task id="20" start="2027-03-01" duration="0" meeting="true" super="false"/>
+        </previous-tasks>
+    </previous>
+    <roles roleset-name="Default"/>
+</project>
